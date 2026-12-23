@@ -3,7 +3,7 @@ Object-oriented Java project demonstrating abstraction, inheritance, method over
 
 ## Project Structure
 - `src/Vehicle.java` — abstract base class with shared fields, driver association, and displayInfo()
-- `src/Car.java`, src/Motorcycle.java, src/Truck.java — subclasses extending Vehicle
+- `src/Car.java`, `src/Motorcycle.java`, `src/Truck.java` — subclasses extending Vehicle
 - `src/Driver.java` — driver entity with license details
 - `src/Main.java` — runner demonstrating polymorphic iteration and unassigned vehicle handling
 - `docs/screenshots/output1.png` — console output screenshot
